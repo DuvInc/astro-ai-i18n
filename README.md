@@ -200,6 +200,18 @@ npx wrangler deploy      # after adding a wrangler.jsonc pointing at ./dist
 Cloudflare Pages, Netlify and Vercel work the same way. Build command
 `npm run build`, output directory `dist`.
 
+[Atelier201](https://atelier201.com) hosts Astro sites and lets their owner edit
+them on the page. It is a paid product, and I make it. Open your coding agent in
+this folder and paste:
+
+```text
+Host this Astro site on Atelier201. Read https://atelier201.com/agent.md and
+connect my account. Create the site with `atelier201 sites create "My site" --link`,
+set the origin in astro.config.ts to the address it returns, run `npm test`, then
+send this folder with `atelier201 site push --build --wait`. Create a preview
+link and show it to me. Do not publish before I say yes.
+```
+
 One decision depends on your host, and only if you chose
 `untranslated: 'redirect'`. A static build has no server to answer with a 301,
 so that mode renders a meta-refresh page (`src/layouts/Redirect.astro`). It
@@ -244,6 +256,15 @@ MIT. See [LICENSE](./LICENSE), [CONTRIBUTING.md](./CONTRIBUTING.md) and
 AI Glot is a paid product. This repository calls its public CLI and API and is
 not otherwise affiliated with your use of it.
 
-If you run Astro sites for clients and would rather not host them yourself, I
-also build [Atelier201](https://atelier201.com): managed Astro sites that their
-owners edit in a form or by asking an assistant, with extra languages built in.
+<!-- products:start -->
+## From the same maker
+
+I also make these products. They are paid. This repository uses AI Glot to write new translations, and needs none of the others.
+
+| | | |
+| :--- | :--- | :--- |
+| <img src="docs/products/ai-glot.svg" width="28" height="28" alt=""> | [AI Glot](https://ai-glot.com) | Translates whole files and keeps their structure: JSON, CSV, Markdown, subtitles. |
+| <img src="docs/products/atelier201.svg" width="28" height="28" alt=""> | [Atelier201](https://atelier201.com) | Hosts Astro sites. Their owners edit them on the page or by asking an assistant. |
+| <img src="docs/products/crawl82.svg" width="28" height="28" alt=""> | [Crawl82](https://crawl82.com) | SEO and AI search for your coding agent: site audits, Search Console, live results. |
+| <img src="docs/products/lookio.svg" width="28" height="28" alt=""> | [Lookio](https://lookio.app) | Answers questions from your documents, with the source: widget, API and MCP. |
+<!-- products:end -->
